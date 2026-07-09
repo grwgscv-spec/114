@@ -1,0 +1,39 @@
+# Unity项目通用 .gitignore
+
+# ====================
+# Unity 自动生成的文件
+# ====================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# ====================
+# IDE 文件
+# ====================
+/*.csproj
+/*.sln
+/*.slnx
+/*.userprefs
+/.vs/
+/.vscode/
+/*.user
+/*.suo
+/*.pidb
+/*.booproj
+/*.svd
+
+# ====================
+# OS 文件
+# ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ====================
+# 其他
+# ====================
+*.dotSettings
